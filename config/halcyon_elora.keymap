@@ -24,7 +24,7 @@
 &studio_unlock  &trans  &trans  &trans  &trans  &trans                                  &trans  &rgb_ug RGB_EFF  &rgb_ug RGB_HUI  &rgb_ug RGB_BRD  &rgb_ug RGB_BRI  &studio_unlock
 &kp CAPSLOCK    &trans  &trans  &trans  &trans  &trans                                  &trans  &trans           &trans           &rgb_ug RGB_TOG  &trans           &trans
 &trans          &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans   &trans   &trans
-                                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                                &kp HOME  &kp END  &trans  &trans  &trans  &trans  &trans  &trans  &kp PG_UP  &kp PG_DN
 &kp C_MUTE      &trans  &trans  &trans  &trans                                                  &trans  &trans  &trans   &trans   &trans
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
