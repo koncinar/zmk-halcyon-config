@@ -13,7 +13,7 @@ include:
     shield: halcyon_elora_left mod_battery_lipo mod_encoder_left
     cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
   - board: halcyon_wireless//zmk
-    shield: halcyon_elora_right mod_battery_lipo mod_display_tft
+    shield: halcyon_elora_right mod_battery_lipo
   - board: halcyon_wireless//zmk
     shield: settings_reset
   - board: halcyon_dongle//zmk
