@@ -10,9 +10,16 @@ render_layout() {
   local M=$'\e[35m'
   local G=$'\e[32m'
 
+  local batt=""
+  if [[ -x /home/rok/Projects/zmk-halcyon-config/scripts/show_battery.sh ]]; then
+    local b
+    b=$(/home/rok/Projects/zmk-halcyon-config/scripts/show_battery.sh --print 2>/dev/null || true)
+    [[ $b == Left:* ]] && batt="   ${G}${b}${R}"
+  fi
+
   cat <<EOF
 
- ${B}${C}HALCYON ELORA${R}  ${D}Layer 0 (Base)${R}
+ ${B}${C}HALCYON ELORA${R}  ${D}Layer 0 (Base)${R}${batt}
  ${D}┌────┬────┬────┬────┬────┬────┐                     ┌────┬────┬────┬────┬────┬────┐${R}
  ${D}│${R} =  ${D}│${R} 1  ${D}│${R} 2  ${D}│${R} 3  ${D}│${R} 4  ${D}│${R} 5  ${D}│                     │${R} 6  ${D}│${R} 7  ${D}│${R} 8  ${D}│${R} 9  ${D}│${R} 0  ${D}│${R} -  ${D}│${R}
  ${D}├────┼────┼────┼────┼────┼────┤                     ├────┼────┼────┼────┼────┼────┤${R}
