@@ -45,7 +45,7 @@ render_layout() {
                 ${D}│${G}HOME${D}│${G}END ${D}│${G}DEL ${D}│ ·  │ ·  │ │ ·  │ ·  │ ·  │${G}PGUP${D}│${G}PGDN${D}│${R}
                 ${D}└────┴────┴────┴────┴────┘ └────┴────┴────┴────┴────┘${R}
 
- ${B}Knob:${R} Rotate = Vol +/-  ${D}│${R} Press = ${G}Ctrl+Alt+Space${R} (Voice)  ${D}│${R} ${C}L1${R}+Press = ${Y}Mute${R}
+ ${B}Knob:${R} Turn = Vol  ${D}│${R} ${Y}Shift${R}+Turn = Tabs  ${D}│${R} ${C}L1${R}+Turn = Bright  ${D}│${R} Press = ${G}Voice${R} (${C}L1${R}: ${Y}Mute${R})
  ${B}Tap/Hold:${R} ${Y}COPY/CUT/CLIP/PSTE${R} = LCTL/LALT/RALT/RCTL  ${D}│${R} ${C}L1/\`${R}  ${Y}RG/↵${R}  ${D}│${R} ${M}RGB${R} = USB
  ${D}Press any key to close...${R}
 EOF

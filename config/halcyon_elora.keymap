@@ -3,6 +3,28 @@
 #include <dt-bindings/zmk/rgb.h>
 
 / {
+    behaviors {
+        vol_or_tab_next: vol_or_tab_next {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp C_VOL_UP>, <&kp LC(TAB)>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        vol_or_tab_prev: vol_or_tab_prev {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp C_VOL_DN>, <&kp LC(LS(TAB))>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        rot_vol_tab: rot_vol_tab {
+            compatible = "zmk,behavior-sensor-rotate";
+            #sensor-binding-cells = <0>;
+            bindings = <&vol_or_tab_next>, <&vol_or_tab_prev>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
@@ -15,7 +37,7 @@
                                          &kp LEFT_ARROW  &kp RIGHT_ARROW  &kp BACKSPACE  &kp LGUI  &lt 1 GRAVE  &mo 1  &mt RGUI ENTER  &kp SPACE  &kp UP_ARROW  &kp DOWN
 &kp LC(LA(SPACE))  &kp GRAVE  &kp CAPSLOCK  &kp BSPC     &kp DEL                                                                                            &kp RET   &kp SPACE    &trans   &trans    &lt 1 C_RECORD
             >;
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+            sensor-bindings = <&rot_vol_tab &inc_dec_kp PG_UP PG_DN &rot_vol_tab &inc_dec_kp PG_UP PG_DN>;
         };
 
         layer_1 {
@@ -27,7 +49,7 @@
                                 &kp HOME  &kp END  &kp DEL  &trans  &trans  &trans  &trans  &trans  &kp PG_UP  &kp PG_DN
 &kp C_MUTE      &trans  &trans  &trans  &trans                                                  &trans  &trans  &trans   &trans   &trans
             >;
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+            sensor-bindings = <&inc_dec_kp C_BRI_UP C_BRI_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp C_BRI_UP C_BRI_DN &inc_dec_kp PG_UP PG_DN>;
         };
     };
 };

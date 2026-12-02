@@ -74,11 +74,11 @@ Hold either innermost thumb key (`L1 / \`` on left or `L1` on right) to activate
 
 ## Left Rotary Encoder (`mod_encoder_left`)
 
-| Action | Layer 0 | Layer 1 |
-| --- | --- | --- |
-| Rotate clockwise | Volume Up (`C_VOL_UP`) | Volume Up (`C_VOL_UP`) |
-| Rotate counter-clockwise | Volume Down (`C_VOL_DN`) | Volume Down (`C_VOL_DN`) |
-| Press knob | `Ctrl + Alt + Space` (voice input) | Mute / unmute toggle (`C_MUTE`) |
+| Action | Layer 0 | Shift + Layer 0 | Layer 1 |
+| --- | --- | --- | --- |
+| Rotate clockwise | Volume Up (`C_VOL_UP`) | Next Tab (`Ctrl + Tab`) | Brightness Up (`C_BRI_UP`) |
+| Rotate counter-clockwise | Volume Down (`C_VOL_DN`) | Previous Tab (`Ctrl + Shift + Tab`) | Brightness Down (`C_BRI_DN`) |
+| Press knob | `Ctrl + Alt + Space` (voice input) | — | Mute / unmute toggle (`C_MUTE`) |
 
 ---
 
