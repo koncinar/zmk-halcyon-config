@@ -28,8 +28,10 @@ render_layout() {
  ${D}│${R}ESC ${D}│${R} A  ${D}│${R} S  ${D}│${R} D  ${D}│${R} F  ${D}│${R} G  ${D}│                     │${R} H  ${D}│${R} J  ${D}│${R} K  ${D}│${R} L  ${D}│${R} ;  ${D}│${R} '  ${D}│${R}
  ${D}├────┼────┼────┼────┼────┼────┼────┬────┐ ┌────┬────┼────┼────┼────┼────┼────┼────┤${R}
  ${D}│${R}SHFT${D}│${R} Z  ${D}│${R} X  ${D}│${R} C  ${D}│${R} V  ${D}│${R} B  ${D}│${Y}COPY${D}│${Y}CUT ${D}│ │${Y}CLIP${D}│${Y}PSTE${D}│${R} N  ${D}│${R} M  ${D}│${R} ,  ${D}│${R} .  ${D}│${R} /  ${D}│${R}SHFT${D}│${R}
+ ${D}│    │    │    │    │    │    │CTRL│ALT │ │ALT │CTRL│    │    │    │    │    │    │${R}
  ${D}└────┴────┴────┼────┼────┼────┼────┼────┤ ├────┼────┼────┼────┼────┼────┴────┴────┘${R}
-                ${D}│${R} ←  ${D}│${R} →  ${D}│${R}BSPC${D}│${Y}LGUI${D}│${B}${C}L1/\`${R}${D}│ │${B}${C} L1 ${R}${D}│${Y}RG/↵${D}│${R}SPC ${D}│${R} ↑  ${D}│${R} ↓  ${D}│${R}
+                ${D}│${R} ←  ${D}│${R} →  ${D}│${R}BSPC${D}│${Y}LGUI${D}│${R} \`  ${D}│ │${B}${C} L1 ${R}${D}│${R} ↵  ${D}│${R}SPC ${D}│${R} ↑  ${D}│${R} ↓  ${D}│${R}
+                ${D}│    │    │    │    │${C} L1 ${D}│ │    │${Y}RGUI${D}│    │    │    │${R}
                 ${D}└────┴────┴────┴────┴────┘ └────┴────┴────┴────┴────┘${R}
 
  ${B}${M}LAYER 1${R}  ${D}(Hold either inner thumb: L1/\` or L1)${R}
@@ -46,8 +48,7 @@ render_layout() {
                 ${D}└────┴────┴────┴────┴────┘ └────┴────┴────┴────┴────┘${R}
 
  ${B}Knob:${R} Turn = Vol  ${D}│${R} ${Y}Shift${R}+Turn = Tabs  ${D}│${R} ${C}L1${R}+Turn = Bright  ${D}│${R} Press = ${G}Voice${R} (${C}L1${R}: ${Y}Mute${R})
- ${B}Tap/Hold:${R} ${Y}COPY/CUT/CLIP/PSTE${R} = LCTL/LALT/RALT/RCTL  ${D}│${R} ${C}L1/\`${R}  ${Y}RG/↵${R}  ${D}│${R} ${M}RGB${R} = USB
- ${D}Press any key to close...${R}
+ ${B}Boxes:${R} Top = Tap, ${D}Bottom = Hold${R}  ${D}│${R}  ${M}RGB${R} = USB-only  ${D}│${R}  ${D}Press any key to close...${R}
 EOF
 }
 
