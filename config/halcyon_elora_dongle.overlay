@@ -1,0 +1,9 @@
+/*
+ * SPDX-License-Identifier: MIT
+ */
+
+&zephyr_udc0 {
+    battery_cdc_acm: battery_cdc_acm {
+        compatible = "zephyr,cdc-acm-uart";
+    };
+};
