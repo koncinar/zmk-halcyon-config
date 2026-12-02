@@ -14,7 +14,7 @@ Reference for [config/halcyon_elora.keymap](config/halcyon_elora.keymap).
 +-------+-------+-------+-------+-------+-------+                       +-------+-------+-------+-------+-------+-------+
 |  ESC  |   A   |   S   |   D   |   F   |   G   |                       |   H   |   J   |   K   |   L   |   ;   |   '   |
 +-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+
-| LSHFT |   Z   |   X   |   C   |   V   |   B   | LCTRL | LALT  | RALT  | RCTRL |   N   |   M   |   ,   |   .   |   /   | RSHFT |
+| LSHFT |   Z   |   X   |   C   |   V   |   B   |CTL/CPY|ALT/CUT|ALT/CLB|CTL/PST|   N   |   M   |   ,   |   .   |   /   | RSHFT |
 +-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+
                         | LEFT  | RIGHT | BSPC  | LGUI  |L1 / ` |  L1   |RGUI/  | SPACE |  UP   | DOWN  |
                         |       |       |       |       |       |       | ENTER |       |       |       |
@@ -25,6 +25,10 @@ Reference for [config/halcyon_elora.keymap](config/halcyon_elora.keymap).
 
 | Key | Tap | Hold |
 | --- | --- | --- |
+| Left inner `CTL/CPY` | Universal Copy (`Super + C`) | `LCTRL` (`&mt LCTRL LG(C)`) |
+| Left inner `ALT/CUT` | Universal Cut (`Super + X`) | `LALT` (`&mt LALT LG(X)`) |
+| Right inner `ALT/CLB` | Clipboard Manager (`Super + Ctrl + V`) | `RALT` (`&mt RALT LG(LC(V))`) |
+| Right inner `CTL/PST` | Universal Paste (`Super + V`) | `RCTRL` (`&mt RCTRL LG(V)`) |
 | Left innermost thumb (`L1 / \``) | `` ` `` (Grave) | Layer 1 (`&lt 1 GRAVE`) |
 | Right innermost thumb (`L1`) | — | Layer 1 (`&mo 1`) |
 | Right 2nd inner thumb (`RGUI / ENTER`) | `ENTER` | `RGUI` / Right Meta (`&mt RGUI ENTER`) |
@@ -46,7 +50,7 @@ Hold either innermost thumb key (`L1 / \`` on left or `L1` on right) to activate
 +-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+
 |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   |
 +-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+
-                        | HOME  |  END  |   ·   |   ·   |   ·   |   ·   |   ·   |   ·   | PG_UP | PG_DN |
+                        | HOME  |  END  |  DEL  |   ·   |   ·   |   ·   |   ·   |   ·   | PG_UP | PG_DN |
                         +-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+
 ```
 
@@ -57,6 +61,7 @@ Hold either innermost thumb key (`L1 / \`` on left or `L1` on right) to activate
 | `L1` + `=` `1`–`0` `-` | `F1` – `F12` |
 | `L1` + `LEFT` / `RIGHT` | `Home` / `End` |
 | `L1` + `UP` / `DOWN` | `Page Up` / `Page Down` |
+| `L1` + `BACKSPACE` | `Delete` (`&kp DEL`) |
 | `L1` + `ESC` | Caps Lock |
 | `L1` + `TAB` or `L1` + `\` | Unlock ZMK Studio (`&studio_unlock`) |
 | `L1` + `L` | Toggle RGB LEDs on / off (`&rgb_ug RGB_TOG`) |
